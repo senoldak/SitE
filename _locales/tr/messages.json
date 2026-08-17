@@ -1,0 +1,14 @@
+{
+  "extensionName": {
+    "message": "Site Palette & Font Inspector Pro",
+    "description": "Eklenti adı"
+  },
+  "extensionDesc": {
+    "message": "Herhangi bir web sitesindeki renkleri, gradyanları, gölgeleri ve fontları çıkarın, canlı inceleyin ve tasarım tokeni olarak dışa aktarın.",
+    "description": "Eklenti açıklaması"
+  },
+  "commandToggleInspector": {
+    "message": "Canlı İnceleyiciyi Aç/Kapat",
+    "description": "Klavye kısayolu açıklaması"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extensionName": {
+    "message": "Site Palette & Font Inspector Pro",
+    "description": "The extension name"
+  },
+  "extensionDesc": {
+    "message": "Extract all colors, gradients, shadows, and fonts from any website, preview typography, use live hover inspector, and export design tokens.",
+    "description": "The extension description"
+  },
+  "commandToggleInspector": {
+    "message": "Toggle Live Hover Inspector",
+    "description": "Description for the keyboard shortcut command"
+  }
+}
